@@ -1,0 +1,11 @@
+node_modules/
+src/public/
+components.json
+esclint.config.js
+package-lock.json
+package.json
+README.md
+tsconfig.app.json
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
